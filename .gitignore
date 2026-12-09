@@ -1,0 +1,7 @@
+# Downloaded + verified at install time, not committed (binary)
+npiperelay.exe
+*.exe
+
+# Runtime
+*.log
+node_modules/
